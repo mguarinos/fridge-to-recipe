@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_start">Get started</string>
+    <string name="welcome_title">Cook what you have</string>
+    <string name="welcome_step_1">List your food</string>
+    <string name="welcome_step_2">Get 3 recipes</string>
+    <string name="welcome_step_3">Private, offline</string>
+    <string name="welcome_note">One AI model to download first</string>
+</resources>

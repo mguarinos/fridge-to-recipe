@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="default_staples">
+        <item>salt</item>
+        <item>pepper</item>
+        <item>oil</item>
+        <item>water</item>
+    </string-array>
+</resources>

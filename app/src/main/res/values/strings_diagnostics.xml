@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_diagnostics">Diagnostics</string>
+    <string name="title_stats">Performance statistics</string>
+    <string name="diag_back">Back</string>
+    <string name="diag_unavailable">Unavailable</string>
+    <string name="diag_model_title">Installed model</string>
+    <string name="diag_no_models">No model is installed yet. Install one in setup first.</string>
+    <string name="diag_model_backend">Runs on: %1$s</string>
+    <string name="diag_backend_cpu" translatable="false">CPU</string>
+    <string name="diag_backend_npu">NPU (experimental)</string>
+    <string name="diag_prompt_label">Prompt</string>
+    <string name="diag_default_prompt">Suggest one quick dish with eggs and tomatoes.</string>
+    <string name="diag_run">Run</string>
+    <string name="diag_cancel">Cancel</string>
+    <string name="diag_loading">Loading the model…</string>
+    <string name="diag_generating">Generating, chunks received: %1$d</string>
+    <string name="diag_output_title">Raw output</string>
+    <string name="diag_output_empty">Nothing generated yet.</string>
+    <string name="diag_error_not_installed">This model is not installed or not supported on this phone.</string>
+    <string name="diag_error_memory">Not enough free memory to load this model. Close other apps and try again.</string>
+    <string name="diag_error_runtime">Error: %1$s</string>
+    <string name="diag_metrics_title">Metrics</string>
+    <string name="diag_metrics_empty">Run a prompt to see its metrics.</string>
+    <string name="diag_engine">Engine</string>
+    <string name="diag_engine_unloaded">No model loaded</string>
+    <string name="diag_engine_loading">Loading %1$s</string>
+    <string name="diag_engine_ready">%1$s ready on %2$s</string>
+    <string name="diag_engine_failed">%1$s failed to load</string>
+    <string name="diag_metric_model">Model ID</string>
+    <string name="diag_metric_backend">Backend</string>
+    <string name="diag_metric_start">Engine start</string>
+    <string name="diag_start_cold">Cold (first call after loading)</string>
+    <string name="diag_start_warm">Warm</string>
+    <string name="diag_metric_load">Engine load time</string>
+    <string name="diag_metric_native_init">Native initialisation</string>
+    <string name="diag_metric_first_chunk">Time to first chunk</string>
+    <string name="diag_metric_native_ttft">Time to first token (native)</string>
+    <string name="diag_metric_total">Total time</string>
+    <string name="diag_metric_chunks">Chunks</string>
+    <string name="diag_metric_chunks_per_second">Chunks per second</string>
+    <string name="diag_metric_characters">Output characters</string>
+    <string name="diag_metric_prefill_tokens">Prefill tokens</string>
+    <string name="diag_metric_prefill_speed">Prefill speed (tokens)</string>
+    <string name="diag_metric_decode_tokens">Decode tokens</string>
+    <string name="diag_metric_decode_speed">Decode speed (tokens)</string>
+    <string name="diag_metric_context_tokens">Context tokens</string>
+    <string name="diag_metric_peak_memory">Peak memory (PSS)</string>
+    <string name="diag_metric_thermal_start">Thermal status before</string>
+    <string name="diag_metric_thermal_end">Thermal status after</string>
+    <string name="diag_metric_battery">Battery temperature</string>
+    <string name="diag_value_ms" translatable="false">%1$,.0f ms</string>
+    <string name="diag_value_seconds" translatable="false">%1$.2f s</string>
+    <string name="diag_value_per_second" translatable="false">%1$.1f /s</string>
+    <string name="diag_value_megabytes">%1$,.0f MB</string>
+    <string name="diag_value_celsius" translatable="false">%1$.1f °C</string>
+    <string name="diag_value_count" translatable="false">%1$,d</string>
+    <string name="diag_thermal_none">None</string>
+    <string name="diag_thermal_light">Light</string>
+    <string name="diag_thermal_moderate">Moderate</string>
+    <string name="diag_thermal_severe">Severe</string>
+    <string name="diag_thermal_critical">Critical</string>
+    <string name="diag_thermal_emergency">Emergency</string>
+    <string name="diag_thermal_shutdown">Shutdown</string>
+    <string name="diag_npu_title">NPU self-test</string>
+    <string name="diag_npu_no_model">No NPU model is installed.</string>
+    <string name="diag_npu_not_run">Not run for this model, app version and Android build.</string>
+    <string name="diag_npu_not_applicable">Not applicable on this phone.</string>
+    <string name="diag_npu_passed">Passed.</string>
+    <string name="diag_npu_failed">NPU unavailable on this phone or build: %1$s</string>
+    <string name="diag_npu_run">Run NPU self-test</string>
+    <string name="diag_npu_running">Testing the NPU. This can take up to a minute.</string>
+    <string name="diag_npu_timed_out">The test did not finish within 60 seconds.</string>
+    <string name="diag_npu_interrupted">The app stopped during the last test.</string>
+    <string name="diag_npu_no_output">The model produced no output.</string>
+    <string name="diag_device_title">Device</string>
+    <string name="diag_device_soc">Chip</string>
+    <string name="diag_device_npu">NPU model variant</string>
+    <string name="diag_device_npu_none">None for this chip</string>
+    <string name="diag_device_ram">Total memory</string>
+    <string name="diag_copy_report">Copy report</string>
+    <string name="diag_report_copied">Report copied.</string>
+    <string name="diag_stats_empty">No runs recorded yet.</string>
+    <string name="diag_stats_copy">Copy CSV</string>
+    <string name="diag_stats_share">Share CSV</string>
+    <string name="diag_stats_clear">Clear history</string>
+    <string name="diag_stats_clear_title">Clear all statistics?</string>
+    <string name="diag_stats_clear_message">The history on this phone will be deleted. This cannot be undone.</string>
+    <string name="diag_stats_clear_confirm">Clear</string>
+    <string name="diag_stats_copied">Statistics copied.</string>
+    <string name="diag_stats_copied_truncated">Copied the newest runs only (limit: %1$d).</string>
+    <string name="diag_stats_shared_truncated">Sharing the newest runs only (limit: %1$d).</string>
+    <string name="diag_stats_averages">Averages by model and backend</string>
+    <string name="diag_stats_history">History</string>
+    <string name="diag_stats_group" translatable="false">%1$s · %2$s</string>
+    <string name="diag_stats_run_count">Runs: %1$d</string>
+    <string name="diag_stats_show">Show all values</string>
+    <string name="diag_stats_hide">Hide details</string>
+    <string name="diag_source_recipes">Recipes</string>
+    <string name="diag_source_diagnostics">Diagnostics</string>
+    <string name="diag_source_evaluation">Evaluation</string>
+    <string name="diag_compare">Compare all installed models</string>
+    <string name="diag_compare_needs_two">Install at least two models to compare them.</string>
+    <string name="diag_compare_fallback">Fell back to %1$s</string>
+    <string name="diag_compare_speed">Prefill %1$s tok/s · decode %2$s tok/s</string>
+    <string name="diag_compare_time">Load %1$s s · first text %2$s s · total %3$s s</string>
+    <string name="diag_compare_memory">%1$s tokens written · peak %2$s MiB</string>
+    <string name="diag_compare_show">Show answer</string>
+    <string name="diag_compare_hide">Hide answer</string>
+    <string name="diag_source_chat">Assistant</string>
+</resources>

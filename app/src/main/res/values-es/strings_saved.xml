@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_saved">Recetas guardadas</string>
+    <string name="title_saved_detail">Receta</string>
+    <string name="saved_back">Atrás</string>
+    <string name="saved_empty_title">Todavía no hay recetas guardadas</string>
+    <string name="saved_empty_body">Guarda una idea de receta y aparecerá aquí. Las recetas se guardan solo en este teléfono.</string>
+    <string name="saved_delete">Eliminar la receta</string>
+    <string name="saved_delete_named">Eliminar %1$s</string>
+    <string name="saved_deleted">«%1$s» eliminada</string>
+    <string name="saved_undo">Deshacer</string>
+    <string name="saved_error">Algo ha fallado con las recetas guardadas. Vuelve a intentarlo.</string>
+    <string name="saved_not_found">Esta receta ya no está guardada.</string>
+    <string name="saved_minutes">%1$d min</string>
+    <string name="saved_language_badge">Idioma: %1$s</string>
+    <string name="saved_model_badge">Modelo: %1$s</string>
+    <string name="saved_on">Guardada el %1$s</string>
+    <string name="saved_used">Ingredientes usados</string>
+    <string name="saved_missing">Ingredientes que faltan</string>
+    <string name="saved_steps">Pasos</string>
+    <string name="saved_input">Tus ingredientes</string>
+    <string name="saved_none">Ninguno</string>
+    <string name="saved_disclaimer">Las sugerencias de la IA pueden ser erróneas; comprueba tú mismo los tiempos de cocción, los alérgenos y la seguridad alimentaria.</string>
+</resources>

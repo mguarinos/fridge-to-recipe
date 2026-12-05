@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_saved">Saved recipes</string>
+    <string name="title_saved_detail">Recipe</string>
+    <string name="saved_back">Back</string>
+    <string name="saved_empty_title">No saved recipes yet</string>
+    <string name="saved_empty_body">Save a recipe idea and it will appear here. Recipes are stored only on this phone.</string>
+    <string name="saved_delete">Delete recipe</string>
+    <string name="saved_delete_named">Delete %1$s</string>
+    <string name="saved_deleted">Deleted “%1$s”</string>
+    <string name="saved_undo">Undo</string>
+    <string name="saved_error">Something went wrong with the saved recipes. Please try again.</string>
+    <string name="saved_not_found">This recipe is no longer saved.</string>
+    <string name="saved_minutes">%1$d min</string>
+    <string name="saved_language_badge">Language: %1$s</string>
+    <string name="saved_model_badge">Model: %1$s</string>
+    <string name="saved_on">Saved on %1$s</string>
+    <string name="saved_used">Ingredients used</string>
+    <string name="saved_missing">Missing items</string>
+    <string name="saved_steps">Steps</string>
+    <string name="saved_input">Your ingredients</string>
+    <string name="saved_none">None</string>
+    <string name="saved_disclaimer">AI suggestions can be wrong; check cooking times, allergens and food safety yourself.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_title">Asistente de cocina</string>
+    <string name="chat_hint">Pregunta algo de cocina</string>
+    <string name="chat_empty">Todo ocurre en tu teléfono. Prueba una sugerencia de abajo.</string>
+    <string name="chat_send">Enviar</string>
+    <string name="chat_stop">Detener</string>
+    <string name="chat_failed">El modelo no pudo responder. Inténtalo de nuevo.</string>
+    <string name="chat_vegetarian">Hazlo vegetariano</string>
+    <string name="chat_no_oven">No tengo horno</string>
+    <string name="chat_substitute">¿Qué puedo sustituir?</string>
+    <string name="chat_faster">Más rápido</string>
+    <string name="chat_avoided_warning">Menciona %1$s, que quieres evitar. Revísalo antes de cocinar.</string>
+</resources>

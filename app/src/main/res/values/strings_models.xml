@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="model_gemma3_1b_cpu">Gemma 3 1B (CPU)</string>
+    <string name="model_gemma4_e2b_npu">Gemma 4 E2B (NPU, experimental)</string>
+    <string name="model_gemma4_e2b_cpu">Gemma 4 E2B (CPU)</string>
+    <string name="model_channel_name">Model downloads</string>
+    <string name="model_channel_description">Progress of model downloads and imports</string>
+    <string name="model_notification_downloading">Downloading model</string>
+    <string name="model_notification_importing">Importing model</string>
+    <string name="model_notification_preparing">Preparing…</string>
+    <string name="model_notification_progress">%1$s of %2$s (%3$d%%)</string>
+    <string name="model_notification_verifying">Verifying: %1$s of %2$s (%3$d%%)</string>
+    <string name="model_notification_cancel">Cancel</string>
+</resources>

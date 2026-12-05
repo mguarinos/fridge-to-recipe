@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Fridge to Recipe</string>
+    <string name="common_back">Back</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_ok">OK</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_remove_item">Remove %1$s</string>
+    <string name="common_model_facts">Parameters: %1$s · model file: %2$s</string>
+    <string name="common_decode">Decode</string>
+    <string name="common_prefill">Prefill</string>
+    <string name="common_first_text">First text</string>
+    <string name="common_total">Total</string>
+    <string name="common_tokens">Tokens in → out</string>
+    <string name="common_memory">Peak memory</string>
+    <string name="common_context">Context used: %1$s of %2$s tokens</string>
+</resources>

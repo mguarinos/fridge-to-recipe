@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Atrás</string>
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_ok">Aceptar</string>
+    <string name="common_edit">Editar</string>
+    <string name="common_remove_item">Quitar %1$s</string>
+    <string name="common_model_facts">Parámetros: %1$s · archivo: %2$s</string>
+    <string name="common_decode">Decode</string>
+    <string name="common_prefill">Prefill</string>
+    <string name="common_first_text">Primer texto</string>
+    <string name="common_total">Total</string>
+    <string name="common_tokens">Tokens in → out</string>
+    <string name="common_memory">Memoria máx.</string>
+    <string name="common_context">Context: %1$s / %2$s tokens</string>
+</resources>

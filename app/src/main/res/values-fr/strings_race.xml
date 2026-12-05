@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="race_title">Course NPU contre CPU</string>
+    <string name="race_explanation">Le même modèle Gemma 4 et la même question, sur le NPU Tensor puis sur le CPU. Tout reste sur votre téléphone.</string>
+    <string name="race_prompt">Explique en environ 120 mots comment faire une bonne sauce tomate.</string>
+    <string name="race_start">Lancer la course</string>
+    <string name="race_replay">Revoir côte à côte</string>
+    <string name="race_needs_both">Installez les deux modèles Gemma 4 (NPU et CPU).</string>
+    <string name="race_verdict">Le NPU écrit %1$s× aussi vite que le CPU</string>
+    <string name="race_live">%1$s fragments/s · %2$s s</string>
+    <string name="race_failed">Cet essai a échoué.</string>
+</resources>

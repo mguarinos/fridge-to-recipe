@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_start">Commencer</string>
+    <string name="welcome_title">Cuisinez ce que vous avez</string>
+    <string name="welcome_step_1">Listez vos aliments</string>
+    <string name="welcome_step_2">3 recettes</string>
+    <string name="welcome_step_3">Privé, hors ligne</string>
+    <string name="welcome_note">Un modèle d’IA à télécharger d’abord</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_saved">Recettes enregistrées</string>
+    <string name="title_saved_detail">Recette</string>
+    <string name="saved_back">Retour</string>
+    <string name="saved_empty_title">Aucune recette enregistrée</string>
+    <string name="saved_empty_body">Enregistrez une idée de recette et elle apparaîtra ici. Les recettes sont conservées uniquement sur ce téléphone.</string>
+    <string name="saved_delete">Supprimer la recette</string>
+    <string name="saved_delete_named">Supprimer %1$s</string>
+    <string name="saved_deleted">« %1$s » supprimée</string>
+    <string name="saved_undo">Annuler</string>
+    <string name="saved_error">Un problème est survenu avec les recettes enregistrées. Veuillez réessayer.</string>
+    <string name="saved_not_found">Cette recette n’est plus enregistrée.</string>
+    <string name="saved_minutes">%1$d min</string>
+    <string name="saved_language_badge">Langue : %1$s</string>
+    <string name="saved_model_badge">Modèle : %1$s</string>
+    <string name="saved_on">Enregistrée le %1$s</string>
+    <string name="saved_used">Ingrédients utilisés</string>
+    <string name="saved_missing">Ingrédients manquants</string>
+    <string name="saved_steps">Étapes</string>
+    <string name="saved_input">Vos ingrédients</string>
+    <string name="saved_none">Aucun</string>
+    <string name="saved_disclaimer">Les suggestions de l’IA peuvent être erronées ; vérifiez vous-même les temps de cuisson, les allergènes et la sécurité alimentaire.</string>
+</resources>

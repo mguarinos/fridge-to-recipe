@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_start">Empezar</string>
+    <string name="welcome_title">Cocina lo que tienes</string>
+    <string name="welcome_step_1">Apunta lo que hay</string>
+    <string name="welcome_step_2">3 recetas</string>
+    <string name="welcome_step_3">Privado, sin red</string>
+    <string name="welcome_note">Primero se descarga un modelo de IA</string>
+</resources>

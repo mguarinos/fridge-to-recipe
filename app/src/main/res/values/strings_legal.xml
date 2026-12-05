@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_licences">Licences</string>
+    <string name="legal_back">Back</string>
+    <string name="legal_model_terms">Model terms</string>
+    <string name="legal_model_terms_note">The app’s licence covers its code only. Each model has its own terms.</string>
+    <string name="legal_gemma_terms">Gemma Terms of Use</string>
+    <string name="legal_gemma_prohibited_use">Gemma Prohibited Use Policy</string>
+    <string name="legal_gemma4_licence">Gemma 4 licence</string>
+    <string name="legal_third_party">Third-party software</string>
+    <string name="legal_notices_missing">The third-party notices are not included in this build.</string>
+    <string name="legal_cannot_open">No app can open this link:</string>
+</resources>

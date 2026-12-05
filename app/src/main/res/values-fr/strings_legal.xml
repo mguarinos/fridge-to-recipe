@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_licences">Licences</string>
+    <string name="legal_back">Retour</string>
+    <string name="legal_model_terms">Conditions des modèles</string>
+    <string name="legal_model_terms_note">La licence de l’application ne couvre que son code. Chaque modèle a ses propres conditions.</string>
+    <string name="legal_gemma_terms">Conditions d’utilisation de Gemma</string>
+    <string name="legal_gemma_prohibited_use">Règles d’utilisation interdite de Gemma</string>
+    <string name="legal_gemma4_licence">Licence de Gemma 4</string>
+    <string name="legal_third_party">Logiciels tiers</string>
+    <string name="legal_notices_missing">Les mentions relatives aux logiciels tiers ne sont pas incluses dans cette version.</string>
+    <string name="legal_cannot_open">Aucune application ne peut ouvrir ce lien :</string>
+</resources>

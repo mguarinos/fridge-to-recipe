@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12 and higher. Models are large and can be fetched again; the token is bound to a Keystore key;
+     saved recipes and statistics stay on this phone only. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="models/" />
+        <exclude domain="file" path="datastore/hf_token.preferences_pb" />
+        <exclude domain="database" path="fridge-to-recipe.db" />
+        <exclude domain="database" path="fridge-to-recipe.db-wal" />
+        <exclude domain="database" path="fridge-to-recipe.db-shm" />
+        <exclude domain="external" path="models/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="models/" />
+        <exclude domain="file" path="datastore/hf_token.preferences_pb" />
+        <exclude domain="database" path="fridge-to-recipe.db" />
+        <exclude domain="database" path="fridge-to-recipe.db-wal" />
+        <exclude domain="database" path="fridge-to-recipe.db-shm" />
+        <exclude domain="external" path="models/" />
+    </device-transfer>
+</data-extraction-rules>

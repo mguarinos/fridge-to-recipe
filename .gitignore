@@ -1,0 +1,16 @@
+*.litertlm
+*.task
+*.tflite
+*.bin
+local.properties
+*.jks
+*.keystore
+keystore.properties
+.gradle/
+build/
+.kotlin/
+.idea/
+*.iml
+.env*
+.DS_Store
+eval/results/raw/
